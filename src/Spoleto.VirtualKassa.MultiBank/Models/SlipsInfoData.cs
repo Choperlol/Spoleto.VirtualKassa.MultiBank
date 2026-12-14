@@ -79,7 +79,7 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
         //public string App { get; set; }
 
         [JsonPropertyName("demo")]
-        public string Demo { get; set; }
+        public bool Demo { get; set; }
 
         [JsonPropertyName("module_gnk_id")]
         public string ModuleGnkId { get; set; }
