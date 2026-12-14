@@ -1,4 +1,5 @@
-﻿using System.Text.Json;
+﻿using System.Globalization;
+using System.Text.Json;
 using System.Text.Json.Serialization;
 
 namespace Spoleto.VirtualKassa.MultiBank.Converters
@@ -11,7 +12,7 @@ namespace Spoleto.VirtualKassa.MultiBank.Converters
             if (reader.TokenType == JsonTokenType.String)
             {
                 var str = reader.GetString();
-                d = Convert.ToDecimal(str);
+                d = Convert.ToDecimal(str, CultureInfo.InvariantCulture);
             }
             else
             {

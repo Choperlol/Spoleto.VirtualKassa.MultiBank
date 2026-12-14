@@ -9,8 +9,8 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
         public string ModuleOperationType { get; set; }
 
         [JsonPropertyName("receipt_sum")]
-        [JsonConverter(typeof(MultiplyDivide100StringConverter))]
-        public string ReceiptSum { get; set; }
+        [JsonConverter(typeof(MultiplyDivide100Converter))]
+        public decimal ReceiptSum { get; set; }
 
         [JsonPropertyName("receipt_cashier_name")]
         public string ReceiptCashierName { get; set; }
