@@ -15,8 +15,8 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
         public string ReceiptCashierName { get; set; }
 
         [JsonPropertyName("receipt_sum")]
-        [JsonConverter(typeof(MultiplyDivide100Converter))]
-        public decimal ReceiptSum { get; set; }
+        [JsonConverter(typeof(MultiplyDivide100StringConverter))]
+        public string ReceiptSum { get; set; }
 
         [JsonPropertyName("receipt_gnk_receivedcash")]
         [JsonConverter(typeof(MultiplyDivide100Converter))]
@@ -54,7 +54,7 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
         public string ModuleGnkId { get; set; }
 
         [JsonPropertyName("app")]
-        public string App { get; set; }
+        public App App { get; set; }
 
         [JsonPropertyName("receipt_gnk_terminalid")]
         public string ReceiptGnkTerminalId { get; set; }
