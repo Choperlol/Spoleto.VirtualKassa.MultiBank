@@ -6,7 +6,7 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
     public class XReportInfoData
     {
         [JsonPropertyName("module_operation_type")]
-        public string ModuleOperationType { get; set; }
+        public int ModuleOperationType { get; set; }
 
         [JsonPropertyName("module_gnk_id")]
         public string ModuleGnkId { get; set; }
@@ -27,29 +27,30 @@ namespace Spoleto.VirtualKassa.MultiBank.Models
         public string ReceiptGnkTime { get; set; }
 
         [JsonPropertyName("lastoperation")]
+        [JsonConverter(typeof(IntAsStringConverter))]
         public int Lastoperation { get; set; }
 
         [JsonPropertyName("offline")]
-        public string Offline { get; set; }
+        public bool Offline { get; set; }
 
         [JsonPropertyName("receipt_gnk_receiptseq")]
         [JsonConverter(typeof(IntAsStringConverter))]
         public int ReceiptGnkReceiptseq { get; set; }
 
         [JsonPropertyName("module_operation_sum_cash")]
-        public int ModuleOperationSumCash { get; set; }
+        public decimal ModuleOperationSumCash { get; set; }
 
         [JsonPropertyName("module_operation_sum_card")]
         public decimal ModuleOperationSumCard { get; set; }
 
         [JsonPropertyName("module_operation_sum_cash_ret")]
-        public int ModuleOperationSumCashRet { get; set; }
+        public decimal ModuleOperationSumCashRet { get; set; }
 
         [JsonPropertyName("module_operation_sum_sales")]
         public decimal ModuleOperationSumSales { get; set; }
 
         [JsonPropertyName("module_operation_sum_return")]
-        public int ModuleOperationSumReturn { get; set; }
+        public decimal ModuleOperationSumReturn { get; set; }
 
         [JsonPropertyName("sale_count")]
         public int SaleCount { get; set; }
